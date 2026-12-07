@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:17:51Z",
+ "generated": "2026-12-07T15:49:46Z",
  "latest": {
   "boe-autonomico|spain/murcia/acts": {
    "attempt": 8,
@@ -17,14 +17,14 @@
     "repo": 179,
     "source_in_scope": 180
    },
-   "check_id": "es-boe-autonomico-20261206T161611Z",
+   "check_id": "es-boe-autonomico-20261207T152054Z",
    "commits": null,
    "corpus": "spain/murcia/acts",
    "error": "KeyError: 'backfill'",
-   "finished": "2026-12-06T16:16:30Z",
+   "finished": "2026-12-07T15:21:37Z",
    "flags": [],
    "gap": 2,
-   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 16:05 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261206T160541Z); this repository's data run to 2026-11-06; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12506 consolidated norms (8878 Estatal, 3628 Autonómico) was read once at 15:06 UTC for the 20 Spanish corpora (check es-boe-autonomico-20261207T150602Z); this repository's data run to 2026-11-06; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -41,7 +41,7 @@
    },
    "snapshot": "2026-12-05T06:15:30Z",
    "source": "boe-autonomico",
-   "started": "2026-12-06T16:16:11Z",
+   "started": "2026-12-07T15:20:54Z",
    "unexplained": 0,
    "verify": null
   }
