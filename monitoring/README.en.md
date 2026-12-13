@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Region of Murcia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-12 15:17 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 2 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-13 15:17 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 2 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
@@ -18,6 +18,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-13 15:17](checks/2026-12.md#es-boe-autonomico-20261213t151705z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-13 14:17](checks/2026-12.md#es-boe-autonomico-20261213t141706z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-13 13:17](checks/2026-12.md#es-boe-autonomico-20261213t131713z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-13 12:17](checks/2026-12.md#es-boe-autonomico-20261213t121712z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-13 06:28](checks/2026-12.md#es-boe-autonomico-20261213t062813z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-12 15:16](checks/2026-12.md#es-boe-autonomico-20261212t151658z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-12 14:17](checks/2026-12.md#es-boe-autonomico-20261212t141703z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-12 13:16](checks/2026-12.md#es-boe-autonomico-20261212t131657z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
