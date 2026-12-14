@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Region of Murcia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-13 15:17 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 2 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-14 15:17 UTC, BOE consolidated legislation, autonomous communities (open data): 17 addresses read; 0 added, 0 changed, 0 removed; the check failed; 2 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
@@ -18,6 +18,15 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-14 15:17](checks/2026-12.md#es-boe-autonomico-20261214t151710z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 14:17](checks/2026-12.md#es-boe-autonomico-20261214t141707z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 13:17](checks/2026-12.md#es-boe-autonomico-20261214t131713z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 12:17](checks/2026-12.md#es-boe-autonomico-20261214t121711z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 11:17](checks/2026-12.md#es-boe-autonomico-20261214t111712z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 10:46](checks/2026-12.md#es-boe-autonomico-20261214t104656z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 09:17](checks/2026-12.md#es-boe-autonomico-20261214t091707z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 08:17](checks/2026-12.md#es-boe-autonomico-20261214t081709z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
+| [2026-12-14 06:25](checks/2026-12.md#es-boe-autonomico-20261214t062557z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-13 15:17](checks/2026-12.md#es-boe-autonomico-20261213t151705z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-13 14:17](checks/2026-12.md#es-boe-autonomico-20261213t141706z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-13 13:17](checks/2026-12.md#es-boe-autonomico-20261213t131713z) | boe-autonomico | 17 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
