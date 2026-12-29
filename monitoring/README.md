@@ -6,18 +6,22 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Región de Murcia: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-22 15:18 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 18 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; la comprobación falló; 2 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
+**Última comprobación:** 2026-12-29 06:13 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 15 direcciones leídas; 0 añadidas, 2 modificadas, 0 retiradas; cambios encontrados; 4 sin publicar, 0 de ellas sin motivo. Avisos: `publish-lag`.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-03 06:31 UTC | la comprobación falló | vigilada |
+| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-29 06:13 UTC | cambios encontrados | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 06:12](checks/2026-12.md#es-boe-autonomico-20261229t061256z) | boe-autonomico | 15 | 0 | 2 | 0 | 4 (0) | cambios encontrados `publish-lag` | — |
+| [2026-12-28 22:54](checks/2026-12.md#es-boe-autonomico-20261228t225412z) | boe-autonomico | 0 | 0 | 0 | 0 | 0 (0) | la comprobación falló | — |
+| [2026-12-23 08:17](checks/2026-12.md#es-boe-autonomico-20261223t081758z) | boe-autonomico | 19 | 0 | 2 | 0 | 5 (0) | la comprobación falló `publish-lag` | — |
+| [2026-12-23 06:22](checks/2026-12.md#es-boe-autonomico-20261223t062225z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-22 15:18](checks/2026-12.md#es-boe-autonomico-20261222t151810z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-22 14:17](checks/2026-12.md#es-boe-autonomico-20261222t141748z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | la comprobación falló `publish-lag` | — |
 | [2026-12-22 13:17](checks/2026-12.md#es-boe-autonomico-20261222t131742z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | la comprobación falló `publish-lag` | — |
@@ -167,13 +171,6 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 | [2026-12-01 06:33](checks/2026-12.md#es-boe-autonomico-20261201t063337z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios `audit-disagrees` | — |
 | [2026-11-30 06:26](checks/2026-11.md#es-boe-autonomico-20261130t062648z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios | — |
 | [2026-11-29 06:26](checks/2026-11.md#es-boe-autonomico-20261129t062636z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios | — |
-| [2026-11-28 06:33](checks/2026-11.md#es-boe-autonomico-20261128t063318z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-27 06:31](checks/2026-11.md#es-boe-autonomico-20261127t063133z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-26 06:31](checks/2026-11.md#es-boe-autonomico-20261126t063127z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-25 06:26](checks/2026-11.md#es-boe-autonomico-20261125t062659z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-24 07:27](checks/2026-11.md#es-boe-autonomico-20261124t072715z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | sin cambios | — |
-| [2026-11-23 14:02](checks/2026-11.md#es-boe-autonomico-20261123t140229z) | boe-autonomico | 26 | 0 | 0 | 0 | 1 (0) | cambios encontrados `audit-disagrees` | [2](https://github.com/lexifina/spain-murcia-law/compare/ea94498795cf...87ab2797f0b4) |
-| [2026-11-23 01:08](checks/2026-11.md#es-boe-autonomico-20261123t010828z) | boe-autonomico | 10 | 0 | 0 | 0 | 4 (0) | sin cambios `publish-lag` | — |
 
 ## Compruébelo usted mismo
 

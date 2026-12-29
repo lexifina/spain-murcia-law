@@ -6,18 +6,22 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Region of Murcia only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:18 UTC, BOE consolidated legislation, autonomous communities (open data): 18 addresses read; 0 added, 0 changed, 0 removed; the check failed; 2 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2026-12-29 06:13 UTC, BOE consolidated legislation, autonomous communities (open data): 15 addresses read; 0 added, 2 changed, 0 removed; changes found; 4 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-03 06:31 UTC | the check failed | watched |
+| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-29 06:13 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 06:12](checks/2026-12.md#es-boe-autonomico-20261229t061256z) | boe-autonomico | 15 | 0 | 2 | 0 | 4 (0) | changes found `publish-lag` | — |
+| [2026-12-28 22:54](checks/2026-12.md#es-boe-autonomico-20261228t225412z) | boe-autonomico | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-23 08:17](checks/2026-12.md#es-boe-autonomico-20261223t081758z) | boe-autonomico | 19 | 0 | 2 | 0 | 5 (0) | the check failed `publish-lag` | — |
+| [2026-12-23 06:22](checks/2026-12.md#es-boe-autonomico-20261223t062225z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-22 15:18](checks/2026-12.md#es-boe-autonomico-20261222t151810z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-22 14:17](checks/2026-12.md#es-boe-autonomico-20261222t141748z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
 | [2026-12-22 13:17](checks/2026-12.md#es-boe-autonomico-20261222t131742z) | boe-autonomico | 18 | 0 | 0 | 0 | 2 (0) | the check failed `publish-lag` | — |
@@ -167,13 +171,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-01 06:33](checks/2026-12.md#es-boe-autonomico-20261201t063337z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change `audit-disagrees` | — |
 | [2026-11-30 06:26](checks/2026-11.md#es-boe-autonomico-20261130t062648z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-11-29 06:26](checks/2026-11.md#es-boe-autonomico-20261129t062636z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change | — |
-| [2026-11-28 06:33](checks/2026-11.md#es-boe-autonomico-20261128t063318z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change `audit-disagrees` | — |
-| [2026-11-27 06:31](checks/2026-11.md#es-boe-autonomico-20261127t063133z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change `audit-disagrees` | — |
-| [2026-11-26 06:31](checks/2026-11.md#es-boe-autonomico-20261126t063127z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change `audit-disagrees` | — |
-| [2026-11-25 06:26](checks/2026-11.md#es-boe-autonomico-20261125t062659z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change `audit-disagrees` | — |
-| [2026-11-24 07:27](checks/2026-11.md#es-boe-autonomico-20261124t072715z) | boe-autonomico | 23 | 0 | 0 | 0 | 1 (0) | no change | — |
-| [2026-11-23 14:02](checks/2026-11.md#es-boe-autonomico-20261123t140229z) | boe-autonomico | 26 | 0 | 0 | 0 | 1 (0) | changes found `audit-disagrees` | [2](https://github.com/lexifina/spain-murcia-law/compare/ea94498795cf...87ab2797f0b4) |
-| [2026-11-23 01:08](checks/2026-11.md#es-boe-autonomico-20261123t010828z) | boe-autonomico | 10 | 0 | 0 | 0 | 4 (0) | no change `publish-lag` | — |
 
 ## Check it yourself
 
