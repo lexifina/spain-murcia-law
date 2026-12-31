@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T06:14:39Z",
+ "generated": "2026-12-31T06:57:21Z",
  "latest": {
   "boe-autonomico|spain/murcia/acts": {
    "attempt": 1,
@@ -15,50 +15,50 @@
    "census": {
     "awaiting_text": 1,
     "checked": 1,
-    "current": 177,
+    "current": 176,
     "gone": 0,
     "held": 179,
     "listed_without_text": 0,
     "newest_at_source": "BOE-A-2026-23274",
     "newest_in_repo": "BOE-A-2026-23274",
     "out_of_scope": 1,
-    "pending": 2,
+    "pending": 3,
     "repo": 179,
     "source_in_scope": 180
    },
-   "check_id": "es-boe-autonomico-20261229T061256Z",
+   "check_id": "es-boe-autonomico-20261231T065529Z",
    "commits": null,
    "corpus": "spain/murcia/acts",
    "error": null,
-   "finished": "2026-12-29T06:13:03Z",
+   "finished": "2026-12-31T06:55:37Z",
    "flags": [
     {
-     "detail": "1 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
+     "detail": "2 norms new or updated at the BOE over 7 days ago are not here in that form after this check's update",
      "flag": "publish-lag"
     }
    ],
-   "gap": 4,
-   "note": "the BOE's list of 12520 consolidated norms (8890 Estatal, 3630 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261229T051859Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "gap": 5,
+   "note": "the BOE's list of 12524 consolidated norms (8892 Estatal, 3632 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261231T051544Z); this repository's data run to 2026-10-30; 1 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "changed",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 15,
+   "requests": 14,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
     "changed": [
      "BOE-A-1982-15031",
-     "BOE-A-2021-21315"
+     "BORM-s-2001-90004"
     ],
     "removed": []
    },
-   "snapshot": "2026-12-28T14:59:06Z",
+   "snapshot": "2026-12-30T12:46:31Z",
    "source": "boe-autonomico",
-   "started": "2026-12-29T06:12:56Z",
+   "started": "2026-12-31T06:55:29Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
